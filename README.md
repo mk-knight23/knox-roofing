@@ -1,79 +1,76 @@
-# Knox Roofing — Premium AI Demo Site
+# Knox Roofing — Premium Demo Site
 
-> Tight, true lines in hand-folded metal. A premium, AI-media-rich concept rebuild of a Dallas–Fort Worth roofing brand built around an in-house sheet metal shop.
+A premium, AI-media-rich demo rebuild of [Knox Roofing](https://www.knoxroofingpros.com/)'s website, a founder-led Dallas&ndash;Fort Worth roofing contractor built around a 4,000 sq ft in-house sheet metal shop.
 
-**Live demo:** https://knox-roofing.vercel.app *(goes live after deploy)*
+**Live demo:** https://knox-roofing.vercel.app (goes live after deploy)
 
 ## What this is
 
-A high-end **demo concept rebuild** of Knox Roofing's website — not the company's live site. It reimagines the brand (founder-led, in-house sheet metal craft, owner-on-every-roof) as a fast, multi-page static site with rich AI-generated media, interactive tooling, and full SEO + answer-engine optimization. Real customer reviews link out to the company's actual Google profile; all people/team imagery is AI-generated for this demo and labeled as such.
+A multi-page, conversion-focused concept rebuild of Knox Roofing's site, re-skinned to the company's real brand and rebuilt with their real content: real services with a metal-roofing emphasis, real founder and team, real Google reviews linked to their live profile, real certifications, and real service areas. It is a design-review demo, **not** the company's live site. Project photos and the logo are real; team and crew portraits are AI-generated and labeled as such.
 
-The visual direction is **folded-metal craft**: a graphite-and-copper palette and an Archivo / Spline Sans type pairing that read as precision and hand-folded craftsmanship rather than generic roofing-contractor red.
+Direction: **folded-metal craft**. Graphite and copper, the Archivo + Spline Sans pairing, and a copper-on-graphite hero treatment that emphasizes Knox's standing-seam metal and in-house fabrication.
 
 ## Features
 
 | Feature | Detail |
 |---|---|
-| Multi-page site | Home, About, Services, Projects, Team, Reviews, Service Areas, Contact |
-| Live-look Google Reviews | Real review text in a carousel widget, linked to Knox's real Google profile (5.0 · 200+) |
-| Certifications marquee | GAF, CertainTeed, Malarkey, DaVinci, McElroy Metal, TRIA, Mule-Hide, NRCA, BBB A+ |
-| AI inspection assistant | Modal chat flow: issue → address → urgency → insurance → photo → contact, with urgent-lead flagging |
-| Instant estimate | Roof size × material → ballpark range → book |
-| 3D roof + damage map | Tappable hotspots and a graphite/copper finish selector |
-| Before / after | Drag slider plus a tagged project gallery |
-| Storm & insurance funnel | 60-second damage check and storm-inspection booking |
-| In-house metal shop feature | Real shop footage dramatizing the 4,000 sq ft fabrication differentiator |
-| Fully responsive | Mobile-first, iOS/Android safe-area aware, 44px+ tap targets, lazy-loaded media |
-| SEO + AEO | Per-page titles/descriptions, Open Graph + Twitter cards, canonical URLs, and JSON-LD (RoofingContractor, FAQPage, BreadcrumbList) |
-
-> No YouTube embeds: the `@Knox_Roofing` channel belongs to a different (California) company, so this build uses the brand's own self-hosted video instead.
+| Multi-page | Home, About, Services, Commercial, Team, Projects, Reviews, Areas, Contact |
+| Live-look Google Reviews | Real 5.0 / 200+ reviews in a carousel, each linked to Knox's live Google profile |
+| Certifications marquee | Knox's real badges: GAF Master Elite, CertainTeed ShingleMaster, Malarkey, DaVinci, McElroy Metal, TRIA, Mule-Hide, NRCA, BBB A+ |
+| AI inspection assistant | Guided triage modal, books a free inspection, flags urgent storm leads |
+| Instant estimate | Size and material picker returns a ballpark range |
+| 3D roof + damage map | Tap hotspots, preview copper/graphite/slate finishes |
+| Before/after slider | Drag-to-compare worn asphalt to a finished Knox roof |
+| Real + AI media | 38 images and 10 videos, including real Knox photos and shop footage |
+| Responsive | Mobile, tablet, desktop; iOS and Android; sticky mobile bar with safe-area |
+| SEO + AEO | Per-page title/description, canonical, Open Graph, Twitter cards, JSON-LD (RoofingContractor with real 5.0/224 aggregateRating, FAQPage, BreadcrumbList), robots.txt, sitemap.xml |
 
 ## Tech
 
-- Static **HTML / CSS / JS** — no build step, no framework, no dependencies.
-- **Google Fonts** (Archivo, Spline Sans) loaded via `<link>`.
-- Deploys on **Vercel** as a zero-config static site (`index.html` at repo root).
+Static HTML, CSS, and JavaScript. Google Fonts (Archivo, Spline Sans). No build step, no framework. Deploys on Vercel as a zero-config static site.
 
 ## Project structure
 
 ```
 .
 ├── index.html          # Home
-├── about.html          # Founder story, mission, values
-├── services.html       # Replacement, metal, repair, storm, insurance, sheet metal
-├── projects.html       # Before/after + tagged gallery
-├── team.html           # Founder + core crew (AI-generated portraits)
-├── reviews.html        # 5.0 review wall, linked to Google
-├── areas.html          # 16 DFW service-area communities
-├── contact.html        # Free-estimate form + FAQ
+├── about.html          # Founder story, values, owner profile
+├── services.html       # Metal, replacement, repair, inspection, storm, tile/slate
+├── commercial.html     # TPO, metal, industrial, HOA/multifamily
+├── team.html           # Dakota Carson + named crew
+├── projects.html       # Before/after, gallery, video showcase
+├── reviews.html        # Live-look Google reviews widget + named-crew grid
+├── areas.html          # 16 DFW communities + map
+├── contact.html        # Contact form, hours, marquee
+├── assets/
+│   ├── site.css        # Brand skin: graphite + copper, Archivo/Spline Sans
+│   └── site.js         # Modals, estimate, reviews carousel, slider, hotspots
+├── media/              # Real Knox photos/video + brand-matched AI media
+├── favicon.png         # Derived from the Knox logo
 ├── robots.txt
-├── sitemap.xml
-├── favicon.png
-├── apple-touch-icon.png
-├── assets/             # site.css, site.js, certs.js
-└── media/              # AI-generated + real brand imagery and video
+└── sitemap.xml
 ```
 
 ## Run locally
 
-```bash
-# Option 1: just open it
-open index.html
+Open `index.html` by double-click, or serve the folder:
 
-# Option 2: serve it
+```
 npx serve .
 ```
 
 ## Deploy
 
-Zero-config static deploy on **Vercel** — `index.html` sits at the repo root, so no framework preset or build command is required. Point Vercel at this repo and ship.
+Vercel static, zero config. The app folder is the repo root, so `index.html` at the root deploys as-is.
 
 ## Brand
 
-- **Palette** — graphite `#24272C` / darker `#15171A`, copper `#B5703A` / deep copper `#8F5527`, warm linen surface `#F2EFEA`, ink `#1B1D21`.
-- **Type** — Archivo (display, 700/800) · Spline Sans (body).
-- **Radius scale** — `0`, `8px`, `14px`, `999px`.
+- Graphite `#24272C` / darker `#15171A`
+- Copper accent `#B5703A` / deep copper `#8F5527`
+- Warm linen surface `#F2EFEA`
+- Display **Archivo**, body **Spline Sans**
+- Radius scale: 0 / 8px / 14px / 999px
 
-## Integrity / demo disclaimer
+## Integrity & demo disclaimer
 
-This is a **demo concept**, not Knox Roofing's live website. AI-generated imagery (team portraits, environment shots) is labeled as such and should be replaced with real staff photos before any live use. Customer reviews are real and link to the company's public Google profile. Certification and manufacturer badges reflect the brand's own published claims.
+This is a demo concept rebuild for design review, not Knox Roofing's live site. Project photos and the logo are real (downloaded from the company's own site). Team and crew portraits are AI-generated and labeled; replace them with real staff photos before going live. All review text is verbatim from public Google reviews and links to Knox Roofing's live Google profile. Certifications shown are the company's own published claims.
